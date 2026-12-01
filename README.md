@@ -2,7 +2,7 @@
 <h> Very simple version of Conway's Game of Life made in python<br><br></h>
 
 
-![](https://raw.githubusercontent.com/ItBePhill/conway-game-of-life/refs/heads/main/conwayclip.gif)
+![](https://raw.githubusercontent.com/ItBePhill/conway-game-of-life/refs/heads/main/newgif.gif)
 
 <h2>Requirements</h2>
 <l>
