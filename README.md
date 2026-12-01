@@ -2,9 +2,6 @@
 <h> Very simple version of Conway's Game of Life made in python</h>
 
 
-
-
-
 <h2>Requirements</h2>
 <l>
 <li> Pillow: https://python-pillow.org/</li>
