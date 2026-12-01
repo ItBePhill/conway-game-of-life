@@ -3,7 +3,7 @@
 
 
 
-![Gif of a glider]("https://github.com/ItBePhill/conway-game-of-life/blob/main/conwayclip.gif")
+![Gif]("https://raw.githubusercontent.com/ItBePhill/conway-game-of-life/refs/heads/main/conwayclip.gif")
 
 <h2>Requirements</h2>
 <l>
