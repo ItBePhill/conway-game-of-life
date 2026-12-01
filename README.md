@@ -3,7 +3,7 @@
 
 
 
-
+![Gif of a glider]("")
 
 <h2>Requirements</h2>
 <l>
